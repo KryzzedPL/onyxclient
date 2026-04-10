@@ -1,0 +1,7 @@
+* {
+    -fx-font-family: "Arial", sans-serif;
+}
+
+.root {
+    -fx-background-color: transparent;
+}

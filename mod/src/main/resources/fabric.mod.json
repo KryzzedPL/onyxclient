@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "onyxclient",
+  "version": "1.0.0",
+  "name": "OnyxClient",
+  "description": "OnyxClient HUD & Overlay mod",
+  "authors": ["OnyxClient"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.onyxclient.OnyxClientMod"]
+  },
+  "mixins": ["onyxclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1"
+  }
+}

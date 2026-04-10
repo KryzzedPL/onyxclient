@@ -1,0 +1,15 @@
+# Build outputs
+mod/.gradle/
+mod/build/
+mod/run/
+launcher/target/
+release/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

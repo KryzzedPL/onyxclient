@@ -1,0 +1,15 @@
+{
+  "category.onyxclient": "OnyxClient",
+
+  "key.onyxclient.hud_editor": "Edytor HUD",
+  "key.onyxclient.emote_menu": "Koło emotek",
+  "key.onyxclient.zoom": "Zoom",
+  "key.onyxclient.freelook": "Swobodne patrzenie",
+
+  "key.onyxclient.emote_1": "Emotka 1 (Machanie)",
+  "key.onyxclient.emote_2": "Emotka 2 (Taniec)",
+  "key.onyxclient.emote_3": "Emotka 3 (Uścisk)",
+  "key.onyxclient.emote_4": "Emotka 4 (Flex)",
+  "key.onyxclient.emote_5": "Emotka 5 (Oklaski)",
+  "key.onyxclient.emote_6": "Emotka 6 (Świętowanie)"
+}

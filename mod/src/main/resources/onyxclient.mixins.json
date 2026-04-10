@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.onyxclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinGameRenderer",
+    "MixinBackgroundRenderer",
+    "MixinInGameHud",
+    "MixinClientPlayerInteractionManager"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
